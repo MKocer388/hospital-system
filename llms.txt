@@ -1,0 +1,12 @@
+PROJECT: Google Antigravity Hospital System
+TYPE: Rails 8 API-Only Backend
+OBJECTIVE: Create a hospital appointment system managed by AI context.
+
+DATA STRUCTURE:
+1. Doctors: Have a name, branch (cardiologist, etc.), and availability status (boolean).
+2. Appointments: Link a patient to a doctor at a specific date/time.
+3. Patients: Basic info.
+
+REQUIRED ENDPOINTS:
+- GET /doctors/available (List only doctors who can take patients)
+- POST /appointments (Book a slot)
